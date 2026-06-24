@@ -1,172 +1,183 @@
-# 🔐 Software Engineer → Application Security → Penetration Testing
+# 🔐 Senior Software Engineer | Backend & API Specialist | Application Security Enthusiast
 
-# 👋 Assalamu Alaikum, I'm Khaled Hassan
+## 👋 Assalamu Alaikum, I'm Khaled Hassan
 
-## Full Stack Software Engineer | Application Security Enthusiast | Aspiring Web Application Penetration Tester
+I am a Senior Software Engineer with 7+ years of experience designing and developing enterprise web applications, REST APIs, payment platforms, and business-critical software solutions using ASP.NET and Laravel.
 
-I am a Software Engineer with 7+ years of experience in designing, developing, and maintaining enterprise web applications using ASP.NET, PHP Laravel, SQL Server, MySQL, and modern web technologies.
+Alongside software engineering, I am actively building expertise in Application Security, Web Application Penetration Testing, Vulnerability Assessment, and Secure Software Development.
 
-Currently, I am transitioning into Cyber Security with a strong focus on:
-
-- Web Application Security
-- Penetration Testing
-- Application Security (AppSec)
-- Vulnerability Assessment
-- Bug Bounty Hunting
-- Secure Software Development
-
-My goal is to become a professional Web Application Penetration Tester and Application Security Engineer.
+My long-term focus is to combine strong software engineering experience with security knowledge to help build secure, scalable, and resilient applications.
 
 ---
 
 ## 🚀 About Me
 
-- 💼 7+ Years of Software Development Experience
-- 🔐 Cisco Ethical Hacker Certified
-- 🐧 RHCSA Certified
-- 🌐 ASP.NET MVC / ASP.NET Core Developer
-- ⚙️ PHP Laravel Developer
-- 🗄️ SQL Server & MySQL
-- 🎯 Learning Web Application Security & Penetration Testing
-- 📚 Active TryHackMe Learner
+* 💼 7+ Years of Professional Software Development Experience
+* 🌐 ASP.NET MVC / ASP.NET Core Developer
+* ⚙️ PHP Laravel Developer
+* 🔐 Cisco Ethical Hacker Certified
+* 🐧 RHCSA Certified
+* 🗄️ SQL Server & MySQL
+* 🔒 Application Security Enthusiast
+* 📚 Application Security Labs & Research
 
 ---
 
 ## 🛠 Technical Skills
 
-### Development
+### Backend Engineering
 
-- ASP.NET MVC
-- ASP.NET Core
-- C#
-- PHP
-- Laravel
-- JavaScript
-- AngularJS
-- REST APIs
-- Payment Gateway Integration
+* ASP.NET MVC / ASP.NET Core
+* PHP Laravel
+* C#
+* JavaScript
+* REST API Development
+* Payment Gateway Integration
+* Database Design
+* System Architecture
 
-### Cyber Security
+### Application Security
 
-- Web Application Security
-- OWASP Top 10
-- Vulnerability Assessment
-- Penetration Testing Fundamentals
-- Security Reporting
-- Risk Assessment
-- Authentication Testing
-- Secure Coding Practices
+* OWASP Top 10
+* Web Application Security Testing
+* Vulnerability Assessment
+* Authentication & Authorization Testing
+* Secure Coding Practices
+* Security Reporting
 
-### Tools
+### Security & Development Tools
 
-- Burp Suite
-- Nmap
-- Wireshark
-- Hydra
-- Git
-- GitHub
-- Linux CLI
-
-### Database
-
-- SQL Server
-- MySQL
+* Burp Suite
+* Nmap
+* Wireshark
+* Linux
+* Git & GitHub
+* Postman
 
 ---
 
-## 🎓 Certifications
+🎓 Certifications
+* Cisco Certified Ethical Hacker
+* Cisco Introduction to Cybersecurity
+* Red Hat Certified System Administrator (RHCSA)
+* Mobile Application Development (BITM / BASIS)
 
-- Cisco Ethical Hacker (2026)
-- RHCSA (Red Hat Certified System Administrator)
-- Mobile Application Development (BITM)
+### Credential Verification
+
+* Cisco Certified Ethical Hacker: https://www.credly.com/badges/9fd2f997-7a63-4a2e-a157-4dda7ea1ece9
+* Cisco Introduction to Cybersecurity: https://www.credly.com/badges/83b98b86-95c5-48e0-8c87-13d7aef04570
+* RHCSA Verification: [https://www.redhat.com/en/services/certification/verify](https://rhtapps.redhat.com/verify?certId=200-029-882)
 
 ---
 
 ## 📂 Featured Repositories
 
-### 🔐 Web Security Learning
-
-My cybersecurity learning journey including:
-
-- Networking Fundamentals
-- Linux Fundamentals
-- Reconnaissance
-- Web Security
-- Security Notes
-- TryHackMe Writeups
+### 💳 Payment Collection Platform
 
 Repository:
+https://github.com/mdkhaledhassan859/payment-collection-platform
 
-👉 https://github.com/mdkhaledhassan859/web-security-learning
+Enterprise-grade payment collection platform featuring:
 
----
-
-## 📝 Security Projects
-
-### Banking Web Application Security Assessment
-
-Training-based penetration testing project covering:
-
-- CORS Security Issues
-- Web Cache Poisoning
-- Input Validation Testing
-- Security Risk Assessment
-- Professional Security Reporting
-
-### TryHackMe Labs
-
-Hands-on learning and writeups covering:
-
-- Offensive Security
-- Defensive Security
-- Linux Fundamentals
-- Windows Fundamentals
-- Networking
-- Vulnerability Analysis
-- AI/ML Security Threats
+* Payment Gateway Integration
+* Transaction Processing
+* Reporting & Monitoring
 
 ---
 
-## 🎯 Current Learning Goals
+### 📨 SMS Management System
 
-- Burp Suite Professional Workflow
-- PortSwigger Web Security Academy
-- SQL Injection Testing
-- Cross-Site Scripting (XSS)
-- Authentication Testing
-- IDOR
-- Bug Bounty Methodology
+Repository:
+https://github.com/mdkhaledhassan859/sms-management-system
 
----
+Bulk messaging and campaign management platform featuring:
 
-## 📈 2026 Goals
-
-- Build a strong Cyber Security Portfolio
-- Complete advanced Web Security Labs
-- Earn income through Cyber Security
-- Transition into Application Security / Penetration Testing
-- Contribute to Security Research
+* SMS Gateway Integration
+* Delivery Tracking
+* Reporting Dashboard
 
 ---
 
-## 🌐 Connect With Me
+### 🏗 System Design Notes
 
-### LinkedIn
+Repository:
+https://github.com/mdkhaledhassan859/system-design-notes
 
+Architecture and engineering notes covering:
 
+* Scalability Concepts
+* Software Architecture Patterns
 
-### TryHackMe
+---
 
-https://tryhackme.com/p/md.khaled5970
+### 🔐 Web Security Learning
 
-### Email
+Repository:
+https://github.com/mdkhaledhassan859/web-security-learning
+
+Cybersecurity learning notes and hands-on labs covering:
+
+* Networking Fundamentals
+* Linux Fundamentals
+* Web Security
 
 
 
 ---
 
-## 💡 Personal Philosophy
+### 📝 Pentest Reports
 
-> "Understanding how applications are built helps me understand how they can be secured."
+Repository:
+https://github.com/mdkhaledhassan859/pentest-reports
 
-I believe that combining software engineering experience with cybersecurity knowledge creates a strong foundation for building secure and resilient applications.
+Security assessment reports and penetration testing documentation covering:
+
+* Vulnerability Assessment
+* Security Findings
+* Risk Analysis
+
+
+---
+
+### 🎯 TryHackMe Writeups
+
+Repository:
+https://github.com/mdkhaledhassan859/tryhackme-writeups
+
+Hands-on learning notes and writeups covering:
+
+* Offensive Security
+* Defensive Security
+* Linux & Windows Fundamentals
+
+---
+
+## 🎯 Current Learning Focus
+
+* PortSwigger Web Security Academy
+* Burp Suite Professional Workflow
+* SQL Injection Testing
+* Cross-Site Scripting (XSS)
+* Authentication Testing
+* IDOR
+* Secure Development Practices
+* Secure Code Review
+* Threat Modeling
+
+---
+
+## 📈 Professional Goals
+
+* Strengthen Application Security Expertise
+* Apply Security Principles in Software Engineering
+* Build Secure and Scalable Systems
+* Expand Web Application Security Knowledge
+* Contribute to Security Research
+
+---
+
+## 💡 Philosophy
+
+> Understanding how applications are built helps me understand how they can be secured.
+
+I believe that combining software engineering experience with application security knowledge creates a strong foundation for building secure, scalable, and resilient systems.
